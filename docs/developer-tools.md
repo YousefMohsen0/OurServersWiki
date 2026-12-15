@@ -266,7 +266,7 @@
 * 🌐 **[Dev Scraping APIs](https://github.com/cporter202/scraping-apis-for-devs)** - واجهات برمجة مخصصة لمساعدة المطورين في سحب وقشط البيانات (Web Scraping)
 * 🌐 **[⁠awesome-transit](https://github.com/MobilityData/awesome-transit)** - واجهات برمجية وبيانات مفتوحة مخصصة لوسائل ومواعيد النقل والمواصلات العامة
 * 🌐 **[⁠NASA API](https://api.nasa.gov/)** - واجهات البرمجة الرسمية المفتوحة من وكالة ناسا للفضاء لجلب صور الفضاء وبيانات الكواكب مجاناً
-* 🌐 **فهارس الـ AI والـ LLM APIs**: [Free LLM API Resources](https://github.com/cheahjs/free-llm-api-resources)، [موديلات OpenRouter المجانية](https://openrouter.ai/models?max_price=0) أو [Together AI Playground](https://api.together.xyz/playground) - فهارس تجمع واجهات البرمجة المجانية لموديلات اللغة والذكاء الاصطناعي لاستخدامها في تطبيقاتك
+* 🌐 **فهارس الـ AI والـ LLM APIs**: [Free LLM API Resources](https://github.com/mnfst/awesome-free-llm-apis)، [موديلات OpenRouter المجانية](https://openrouter.ai/models?max_price=0) أو [Together AI Playground](https://api.together.xyz/playground) - فهارس تجمع واجهات البرمجة المجانية لموديلات اللغة والذكاء الاصطناعي لاستخدامها في تطبيقاتك
 * 🌐 **[AI Price Compare](https://countless.dev/)** أو **[PricePerToken](https://pricepertoken.com/)** - مواقع ممتازة للمقارنة بين أسعار وتكلفة واجهات برمجة الموديلات المختلفة (تكلفتها لكل ألف توكن) لشركات الذكاء الاصطناعي
 * ⭐ **[Hoppscotch](https://hoppscotch.io/)**، [Firecamp](https://firecamp.dev/) أو [Strapi](https://strapi.io/) - من أفضل وأجمل الأدوات البديلة لـ Postman لبناء واختبار وإرسال طلبات الـ APIs (بمختلف أنواعها REST, GraphQL) بواجهات ويب سريعة وجميلة جداً ومفتوحة المصدر تماماً
 * ⭐ **[Shizuku Fork](https://github.com/thedjchi/Shizuku)**، [Shizuku الرسمي](https://shizuku.rikka.app/) / [أدوات مساعدة](https://github.com/legendsayantan/ShizuTools) / [GitHub](https://github.com/RikkaApps/Shizuku) أو [Dhizuku](https://github.com/iamr0s/Dhizuku) - برمجيات جبارة للأندرويد تتيح للتطبيقات العادية استخدام واجهات برمجة النظام العليا (System APIs) مباشرة بصلاحيات متقدمة من غير الحاجة لعمل روت كامل للجهاز
@@ -557,7 +557,7 @@
 
 ## ▷ Developer Utilities (أدوات أتمتة وتحويل الكود للـ LLMs)
 
-* 🌐 **[Free LLM API Resources](https://github.com/cheahjs/free-llm-api-resources)** - مصادر ومراجع لاستخدام واجهات البرمجة لموديلات اللغة
+* 🌐 **[Free LLM API Resources](https://github.com/mnfst/awesome-free-llm-apis)** - مصادر ومراجع لاستخدام واجهات البرمجة لموديلات اللغة
 * ⭐ **[⁠CodeRabbit](https://www.coderabbit.ai/)** / [ملاحظة وشرح](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/CodeRabbit.md) أو [PR-Agent](https://github.com/qodo-ai/pr-agent) - أدوات وربوتات ذكية جداً يتم ربطها بحساب جيتهاب لتقوم بمراجعة وفحص الـ Pull Requests تلقائياً لحظة رفعها، وتقديم تقارير وشرح للثغرات والـ Bugs في كودك باحترافية
 * [Skills](https://skills.sh/) - أداة متميزة تتيح إضافة قدرات ومهارات برمجية جديدة ومتخصصة لعملاء الذكاء الاصطناعي
 * [⁠Code2prompt](https://github.com/mufeedvh/code2prompt) - أداة جبارة تقوم بتحليل مجلد مشروعك بالكامل وتحويل شجرة الملفات والأكواد إلى نص منظم ومجهز (Prompt) لتقوم بلصقه في شات الذكاء الاصطناعي ليفهم مشروعك دفعة واحدة
